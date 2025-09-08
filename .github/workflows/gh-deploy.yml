@@ -1,14 +1,9 @@
 name: Github Pages Deployment
 
-on:
-  push:
-    branches:
-      - master
-
-# Reference: https://github.com/marketplace/actions/deploy-mkdocs
+on: push
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v2
       - name: Deploy to GitHub Pages
